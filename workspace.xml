@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="NONE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="079907e4-2495-4ec8-9a4b-2dee5eb256b2" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../demo_first/lib/data/isar_todo.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../demo_first/lib/data/isar_todo.g.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../demo_first/lib/data/models/isar_todo.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../demo_first/lib/data/models/todo.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../demo_first/lib/data/repository/isar_todo_repo.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../demo_first/lib/domain/flutter_bloc/flutter_bloc.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../demo_first/lib/domain/models/todo.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../demo_first/lib/domain/package;flutter/material.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../demo_first/lib/domain/repository/todo_repo.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../demo_first/lib/domain/todo.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../demo_first/lib/domain/todo_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../demo_first/lib/domain/todo_view.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../demo_first/lib/main.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../demo_first/lib/presentation/todo_cubit.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../demo_first/lib/presentation/todo_page.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../demo_first/lib/presentation/todo_view.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../demo_first/test/flutter/material.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../demo_first/test/widget_test.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/android/app/google-services.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/boy img.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/boy img2.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/headphone img.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/laptop img.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/login img.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/login2 img.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/shoe img.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/tv img.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/pages/Order.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/pages/bottomnav.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/pages/home.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/pages/login.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/pages/onboarding.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/pages/product_detail.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/pages/profile.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/pages/signin.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/pages/signup.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/widget/support_widget.dart" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="35TVoIdmDncsCdvFfMA5ruZi4kS" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Flutter.main.dart.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "cf.first.check.clang-format": "false",
+    "cidr.known.project.marker": "true",
+    "dart.analysis.tool.window.visible": "false",
+    "git-widget-placeholder": "stable",
+    "io.flutter.reload.alreadyRun": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/flutter/shopping_app/android/app",
+    "settings.editor.selected.configurable": "preferences.general",
+    "show.migrate.to.gradle.popup": "false"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\flutter\shopping_app\android\app" />
+      <recent name="C:\flutter\shopping_app\assets" />
+      <recent name="C:\flutter\shopping_app\images" />
+    </key>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="079907e4-2495-4ec8-9a4b-2dee5eb256b2" name="Changes" comment="" />
+      <created>1763134240604</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1763134240604</updated>
+    </task>
+    <servers />
+  </component>
+</project>
